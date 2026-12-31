@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#07101e">
+    <meta name="description" content="2027-yil uchun sehrli, shishadek tiniq Yangi yil tabrigi.">
+    <title>Yangi yil muborak — 2027</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="experience" id="experience">
+      <div class="aurora aurora--one" aria-hidden="true"></div>
+      <div class="aurora aurora--two" aria-hidden="true"></div>
+      <div class="moon-halo" aria-hidden="true"><span></span></div>
+      <div class="mountains mountains--back" aria-hidden="true"></div>
+      <div class="mountains mountains--front" aria-hidden="true"></div>
+      <div class="snowbank" aria-hidden="true"></div>
+      <canvas class="weather-canvas" id="weather" aria-hidden="true"></canvas>
+      <div class="ambient-grain" aria-hidden="true"></div>
+
+      <section class="intro-screen" id="intro" aria-labelledby="intro-title">
+        <div class="intro-card glass-panel">
+          <div class="eyebrow"><span class="eyebrow-line"></span> QISHNING ENG GO‘ZAL LAHZASI <span class="eyebrow-line"></span></div>
+          <div class="intro-ornament" aria-hidden="true"><span>✦</span><i></i><span>✧</span></div>
+          <h1 id="intro-title">🎄 YANGI YIL<br><span>MUBORAK! 🎄</span></h1>
+          <div class="intro-credits">
+            <p><span>Sayt yaratuvchisi</span> Sharipov Sanjar</p>
+            <p><span>Dizayn</span> Sharipov Sanjar</p>
+          </div>
+          <button class="open-button glass-button" id="open-button" type="button">
+            <span>OCHISH</span><span class="button-arrow" aria-hidden="true">↗</span>
+          </button>
+          <p class="intro-footnote">Yangi yil mo‘jizasi boshlanmoqda</p>
+        </div>
+        <div class="intro-spark intro-spark--a" aria-hidden="true">✦</div>
+        <div class="intro-spark intro-spark--b" aria-hidden="true">✧</div>
+        <div class="intro-spark intro-spark--c" aria-hidden="true">·</div>
+      </section>
+
+      <section class="greeting-screen" id="greeting" aria-labelledby="greeting-title" aria-hidden="true" inert>
+        <header class="topbar">
+          <a class="wordmark" href="#greeting" aria-label="Yangi yil 2027 bosh sahifasi">
+            <span class="wordmark-star">✳</span><span>WINTER <b>’27</b></span>
+          </a>
+          <div class="topbar-note"><span class="live-dot"></span> YANGI BOSHLANISHLAR MAVSUMI</div>
+          <button class="music-button glass-button" id="music-button" type="button" aria-pressed="false" aria-label="Rojdestvo musiqasini ijro etish">
+            <span class="music-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span class="music-label">MUSIQA</span>
+          </button>
+        </header>
+
+        <div class="scene">
+          <div class="tree-glow" aria-hidden="true"></div>
+          <div class="tree-wrap" aria-label="Chiroqlar va bezaklar bilan bezatilgan archa" role="img">
+            <svg class="christmas-tree" viewBox="0 0 440 650" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="fir" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#b2e8dd"/>
+                  <stop offset=".32" stop-color="#397a76"/>
+                  <stop offset="1" stop-color="#102c3a"/>
+                </linearGradient>
+                <linearGradient id="firDeep" x1="0" x2=".8" y1="0" y2="1">
+                  <stop offset="0" stop-color="#82c5b7"/>
+                  <stop offset=".38" stop-color="#235c5d"/>
+                  <stop offset="1" stop-color="#0b202e"/>
+                </linearGradient>
+                <radialGradient id="bauble">
+                  <stop offset="0" stop-color="#fff8d9"/>
+                  <stop offset=".27" stop-color="#e8c879"/>
+                  <stop offset="1" stop-color="#9d6928"/>
+                </radialGradient>
+                <filter id="lightGlow" x="-300%" y="-300%" width="700%" height="700%">
+                  <feGaussianBlur stdDeviation="3" result="blur"/>
+                  <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+              </defs>
+              <ellipse cx="221" cy="626" rx="131" ry="15" fill="#d5e6ef" opacity=".17"/>
+              <path d="M212 508h24v99h-24z" fill="#594333"/>
+              <path d="M222 17 158 130h40L112 245h53L87 369h61L58 502h326l-90-133h61l-79-124h53l-86-115h39z" fill="url(#fir)" stroke="#d7fff0" stroke-opacity=".31" stroke-width="2"/>
+              <path d="M220 46 159 137l39-7-84 120 57-16-81 144 69-22-91 141h152V35z" fill="url(#firDeep)" opacity=".8"/>
+              <path d="M120 239c54 31 130 34 202 2M91 367c76 42 167 40 256-1M67 495c101 48 206 47 305 1" fill="none" stroke="#e8fff5" stroke-opacity=".58" stroke-width="3"/>
+              <path d="M117 256c66 36 144 39 207 5M91 386c81 40 170 41 261 0M70 514c100 40 202 44 297 0" fill="none" stroke="#bcead9" stroke-opacity=".52" stroke-width="5"/>
+              <path d="M222 8 232 29l23 3-17 16 4 23-20-11-20 11 4-23-17-16 23-3z" fill="#fff1bd" stroke="#fff9e7" stroke-width="2" filter="url(#lightGlow)"/>
+              <g class="tree-lights" filter="url(#lightGlow)">
+                <circle cx="181" cy="165" r="4" fill="#ffcf70"/><circle cx="255" cy="183" r="4" fill="#bbf5ff"/>
+                <circle cx="138" cy="280" r="4" fill="#fff0b0"/><circle cx="294" cy="272" r="4" fill="#f3a9a2"/>
+                <circle cx="104" cy="412" r="4" fill="#b9f4f4"/><circle cx="335" cy="406" r="4" fill="#ffcc72"/>
+                <circle cx="151" cy="472" r="4" fill="#f7adbb"/><circle cx="275" cy="488" r="4" fill="#e9f4a8"/>
+              </g>
+              <g class="ornaments">
+                <circle cx="222" cy="123" r="9" fill="url(#bauble)"/><circle cx="188" cy="219" r="10" fill="#c48b87"/><circle cx="268" cy="231" r="10" fill="url(#bauble)"/>
+                <circle cx="137" cy="336" r="11" fill="url(#bauble)"/><circle cx="221" cy="328" r="10" fill="#c48b87"/><circle cx="305" cy="345" r="11" fill="url(#bauble)"/>
+                <circle cx="104" cy="460" r="10" fill="#c48b87"/><circle cx="188" cy="422" r="11" fill="url(#bauble)"/><circle cx="278" cy="436" r="11" fill="#c48b87"/><circle cx="339" cy="476" r="9" fill="url(#bauble)"/>
+              </g>
+              <g fill="none" stroke="#f8e9ba" stroke-opacity=".76" stroke-width="1.5">
+                <path d="M220 112v5M186 207v5M266 219v5M135 323v5M219 315v5M303 332v5M102 447v5M186 409v5M276 423v5M337 463v5"/>
+              </g>
+              <path d="M105 578h270l-20 37H125z" fill="#eee7d9" opacity=".8"/>
+              <path d="m105 578 58-13 65 14 67-14 80 13" fill="none" stroke="#fff" stroke-opacity=".72" stroke-width="4"/>
+            </svg>
+          </div>
+          <div class="tree-caption"><span class="caption-rule"></span> UYINGIZGA FAYZ VA NUR OLIB KELSIN <span class="caption-rule"></span></div>
+          <div class="gift gift--one" aria-hidden="true"><div></div></div>
+          <div class="gift gift--two" aria-hidden="true"><div></div></div>
+          <div class="firework firework--one" aria-hidden="true"></div>
+          <div class="firework firework--two" aria-hidden="true"></div>
+          <div class="firework firework--three" aria-hidden="true"></div>
+        </div>
+
+        <article class="greeting-card glass-panel">
+          <div class="card-topline"><span>YURAKDAN TABRIK</span><span class="card-topline-star">✧</span><span>01 — 01 — 2027</span></div>
+          <h1 id="greeting-title"><span>✨</span> 2027 — YANGI YIL<br><em>MUBORAK!</em> <span>✨</span></h1>
+          <div class="gold-divider"><i></i><span>✦</span><i></i></div>
+          <div class="greeting-copy">
+            <p>Yangi yil hayotingizga cheksiz quvonch, qalbingizga xotirjamlik va xonadoningizga fayz-u baraka olib kelsin!</p>
+            <p>Barcha ezgu orzularingiz ushalib, yangi yil unutilmas baxtli lahzalarga boy bo‘lsin!</p>
+          </div>
+          <p class="signature">❤️ Yangi yilingiz muborak!</p>
+          <div class="card-footer"><span>MEHR BILAN, SANJAR</span><span class="footer-snowflake">❄</span><span>YANGI YIL · YANGI MO‘JIZALAR</span></div>
+        </article>
+        <footer class="page-footer"><span>QISHGI MO‘JIZA</span><span class="footer-center">✦</span><span>2027</span></footer>
+      </section>
+
+      <div class="music-notice glass-panel" id="music-notice" role="status" aria-live="polite" hidden>
+        <span class="notice-symbol" aria-hidden="true">♫</span>
+        <span class="notice-copy"><strong>Musiqa fayli topilmadi</strong><small>MP3 faylini <code>music/all-i-want-for-christmas-is-you.mp3</code> manziliga qo‘shing.</small></span>
+        <button class="notice-close" id="notice-close" type="button" aria-label="Xabarni yopish">×</button>
+      </div>
+      <audio id="holiday-audio" preload="none" src="music/all-i-want-for-christmas-is-you.mp3"></audio>
+    </main>
+  </body>
+</html>
